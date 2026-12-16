@@ -1,76 +1,61 @@
-# 🧠  Simple Neural Network in C (AND & OR Gates) 
+# Simple Neural Network in C
 
+A beginner-friendly neural network implemented in C that learns **AND** and **OR** logic gates.
 
-This project demonstrates a basic **single-layer neural network** (perceptron) implemented in **C**, trained to learn the behavior of logic gates: **AND** and **OR**.
+## Features
 
-It's designed as a learning tool for beginners who want to understand the fundamentals of neural networks without using any external libraries.
+- Implements a single-layer neural network.
+- Learns AND and OR logic gates.
+- Uses the sigmoid activation function.
+- Implements forward propagation and gradient descent.
+- Written in C without external machine learning libraries.
 
----
+## Logic Gates
 
-## 🚀 Features
+### AND Gate
 
-- Learn **AND** or **OR** gate using the same code
-- Implements:
-  - Forward propagation
-  - Sigmoid activation function
-  - Backpropagation with gradient descent
-- Clean, commented C code for easy understanding
+| A | B | Output |
+|---|---|---|
+| 0 | 0 | 0 |
+| 0 | 1 | 0 |
+| 1 | 0 | 0 |
+| 1 | 1 | 1 |
 
----
+### OR Gate
 
-## 🧪 Logic Gates Overview
+| A | B | Output |
+|---|---|---|
+| 0 | 0 | 0 |
+| 0 | 1 | 1 |
+| 1 | 0 | 1 |
+| 1 | 1 | 1 |
 
-### ✅ AND Gate
+## Requirements
 
-| Input A | Input B | Output |
-|---------|---------|--------|
-|   0     |    0    |   0    |
-|   0     |    1    |   0    |
-|   1     |    0    |   0    |
-|   1     |    1    |   1    |
+- GCC compiler
+- Make
+- Any C code editor
 
-### ✅ OR Gate
+## Compile
 
-| Input A | Input B | Output |
-|---------|---------|--------|
-|   0     |    0    |   0    |
-|   0     |    1    |   1    |
-|   1     |    0    |   1    |
-|   1     |    1    |   1    |
+```bash
+make
+```
 
-- The more you train, the more **accurate the output becomes.**
-   <br><br>
-  📡  To train the model more to get accurate output,
-     - For OR Gate Change the test number in line 28
-     - For AND Gate Change the epochs number in line 28
-    
----
+## Run
 
-## 🛠️ Getting Started
+```bash
+./and
+./or
+```
 
-### 🔧 Prerequisites
-- Code editor  (vscode , codeblock)
-- C Compiler   (e.g. `gcc`)
+## Clean
 
+```bash
+make clean
+```
 
+## Learning Purpose
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+This project is created to understand the basics of neural networks, including neurons, weights, bias, activation functions, and training.
 
