@@ -11,7 +11,6 @@ float sigmod(float x){
 float sigmod_derivative(float x){
     return x*(1-x);
 }
-
 int main(){
     srand(time(NULL));
     float input[4][2]={{0,0},{0,1},{1,0},{1,1}};
