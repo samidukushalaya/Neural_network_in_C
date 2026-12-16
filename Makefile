@@ -7,16 +7,13 @@ or: OR_Logic_gate.c
 	$(CC) $(CFLAGS) -o or OR_Logic_gate.c -lm
 
 and: AND_Logic_gate.c
-    $(CC) $(CFLAGS) -o and AND_Logic_gate.c -lm	
+	$(CC) $(CFLAGS) -o and AND_Logic_gate.c -lm
 
-run-or: or
+run_or: or
 	./or
-
-run-and: and
+run_and: and
 	./and
 
+//use TAB 	
 clean:
-	rm -f or and
-
-
-
+	rm -f or and 
