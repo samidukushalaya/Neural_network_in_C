@@ -12,7 +12,7 @@ A beginner-friendly neural network implemented in C that learns **AND** and **OR
 
 ## Logic Gates
 
-### AND Gate
+### AND Gate                     
 
 | A | B | Output |
 |---|---|---|
@@ -29,6 +29,14 @@ A beginner-friendly neural network implemented in C that learns **AND** and **OR
 | 0 | 1 | 1 |
 | 1 | 0 | 1 |
 | 1 | 1 | 1 |
+
+### NOT Gate
+
+| A | Output |
+|---|---|
+| 0 | 1 |
+| 1 | 0 |
+
 
 ## Requirements
 
